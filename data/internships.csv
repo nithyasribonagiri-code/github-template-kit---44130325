@@ -1,0 +1,121 @@
+internship_id,company,role,skills_required,mode,city,stipend,deadline
+INT0001,BrightPath AI,Robotics Intern,ROS;Python;C++;Control Systems;Data Structures,Onsite,Thiruvananthapuram,12000,2027-02-24
+INT0002,OrbitSoft Solutions,Digital Marketing Intern,SEO;Content Writing;Analytics;Social Media,Hybrid,Chennai,7000,2026-12-21
+INT0003,DataNest Solutions,MATLAB Research Intern,MATLAB;Signal Processing;Simulink;Engineering,Remote,Any,10000,2027-01-20
+INT0004,CloudSpring Technologies,Robotics Intern,ROS;Python;C++;Control Systems;Problem Solving,Remote,Jaipur,15000,2027-03-07
+INT0005,QuantumLeaf Labs,VLSI Design Intern,Verilog;Digital Electronics;CMOS;Linux;Documentation,Hybrid,Bengaluru,8000,2027-02-01
+INT0006,NexGen Robotics,Robotics Intern,ROS;Python;C++;Control Systems,Onsite,Coimbatore,7000,2027-03-14
+INT0007,NexGen Robotics,IoT Developer Intern,Arduino;ESP32;C++;Sensors;Raspberry Pi,Remote,Any,35000,2027-01-26
+INT0008,CircuitTree Labs,Cloud Engineering Intern,AWS;Linux;Docker;Python;Data Structures,Remote,Any,18000,2027-01-23
+INT0009,OrbitSoft Solutions,Cybersecurity Intern,Networking;Linux;Python;Cybersecurity,Onsite,Noida,18000,2027-02-21
+INT0010,DataNest Solutions,AI Research Intern,Python;Deep Learning;TensorFlow;Research;Problem Solving,Onsite,Hyderabad,7000,2027-01-24
+INT0011,PrimeLogic Technologies,MATLAB Research Intern,MATLAB;Signal Processing;Simulink;Engineering,Onsite,Bengaluru,30000,2027-01-23
+INT0012,NexGen Robotics,MATLAB Research Intern,MATLAB;Signal Processing;Simulink;Engineering,Onsite,Thiruvananthapuram,5000,2027-03-04
+INT0013,Vertex Innovations,VLSI Design Intern,Verilog;Digital Electronics;CMOS;Linux;Documentation,Onsite,New Delhi,20000,2027-01-15
+INT0014,SilverOak Networks,Machine Learning Intern,Python;Machine Learning;Pandas;Scikit-learn;Documentation,Onsite,Ahmedabad,7000,2027-01-24
+INT0015,NovaCore Systems,Software Development Intern,Java;Python;SQL;Git,Onsite,Jaipur,5000,2027-01-23
+INT0016,SilverOak Networks,AI Research Intern,Python;Deep Learning;TensorFlow;Research;Data Structures,Hybrid,Noida,20000,2027-02-26
+INT0017,NovaCore Systems,Software Development Intern,Java;Python;SQL;Git,Remote,Mumbai,15000,2027-03-12
+INT0018,NovaCore Systems,Cybersecurity Intern,Networking;Linux;Python;Cybersecurity,Onsite,Chennai,7000,2027-01-28
+INT0019,BluePeak Analytics,UI/UX Design Intern,Figma;Wireframing;Prototyping;UI Design;Raspberry Pi,Onsite,Coimbatore,30000,2027-03-04
+INT0020,GreenGrid Energy,MATLAB Research Intern,MATLAB;Signal Processing;Simulink;Engineering;Communication,Hybrid,Kolkata,18000,2027-02-04
+INT0021,AsterByte Technologies,MATLAB Research Intern,MATLAB;Signal Processing;Simulink;Engineering,Remote,Pune,35000,2027-02-17
+INT0022,CodeCrafters India,Business Analyst Intern,Excel;SQL;Communication;PowerPoint,Onsite,Hyderabad,12000,2027-03-21
+INT0023,AsterByte Technologies,Machine Learning Intern,Python;Machine Learning;Pandas;Scikit-learn,Onsite,Thiruvananthapuram,8000,2027-02-18
+INT0024,MiraTech Research,Machine Learning Intern,Python;Machine Learning;Pandas;Scikit-learn,Hybrid,Coimbatore,35000,2027-02-28
+INT0025,CodeCrafters India,Software Development Intern,Java;Python;SQL;Git,Remote,Any,12000,2027-02-28
+INT0026,GreenGrid Energy,Digital Marketing Intern,SEO;Content Writing;Analytics;Social Media;Documentation,Remote,Any,15000,2027-03-05
+INT0027,BluePeak Analytics,Business Analyst Intern,Excel;SQL;Communication;PowerPoint,Hybrid,Noida,40000,2027-03-11
+INT0028,BluePeak Analytics,Machine Learning Intern,Python;Machine Learning;Pandas;Scikit-learn,Remote,Any,15000,2027-01-03
+INT0029,OrbitSoft Solutions,Business Analyst Intern,Excel;SQL;Communication;PowerPoint;Git,Onsite,Bengaluru,18000,2027-03-12
+INT0030,CloudSpring Technologies,Cloud Engineering Intern,AWS;Linux;Docker;Python;Problem Solving,Onsite,Kochi,20000,2027-02-15
+INT0031,Skyline Cyberworks,Frontend Developer Intern,HTML;CSS;JavaScript;React;Teamwork,Remote,Kolkata,25000,2027-02-15
+INT0032,NexGen Robotics,Cloud Engineering Intern,AWS;Linux;Docker;Python;Git,Remote,Any,20000,2027-02-13
+INT0033,TerraNova Automation,Cloud Engineering Intern,AWS;Linux;Docker;Python;Communication,Hybrid,Ahmedabad,30000,2027-03-06
+INT0034,Crestline Digital,Electronics Design Intern,PCB Design;Altium;Circuit Analysis;Electronics,Remote,Ahmedabad,8000,2027-03-09
+INT0035,AsterByte Technologies,Data Analyst Intern,Python;SQL;Excel;Power BI,Remote,Any,30000,2027-02-09
+INT0036,CircuitTree Labs,AI Research Intern,Python;Deep Learning;TensorFlow;Research,Onsite,Chennai,18000,2027-02-22
+INT0037,TechHarbor Labs,Electronics Design Intern,PCB Design;Altium;Circuit Analysis;Electronics,Hybrid,Ahmedabad,7000,2027-01-01
+INT0038,CodeCrafters India,Business Analyst Intern,Excel;SQL;Communication;PowerPoint,Onsite,New Delhi,35000,2027-02-22
+INT0039,BrightPath AI,Electronics Design Intern,PCB Design;Altium;Circuit Analysis;Electronics,Remote,Any,10000,2027-01-30
+INT0040,QuantumLeaf Labs,Data Analyst Intern,Python;SQL;Excel;Power BI;Raspberry Pi,Hybrid,Thiruvananthapuram,35000,2027-03-14
+INT0041,Skyline Cyberworks,Cloud Engineering Intern,AWS;Linux;Docker;Python,Hybrid,Jaipur,5000,2027-02-09
+INT0042,TerraNova Automation,Data Analyst Intern,Python;SQL;Excel;Power BI,Onsite,Noida,25000,2027-01-22
+INT0043,TerraNova Automation,UI/UX Design Intern,Figma;Wireframing;Prototyping;UI Design,Remote,Any,8000,2027-02-21
+INT0044,Axiom Semiconductor,Cybersecurity Intern,Networking;Linux;Python;Cybersecurity;Teamwork,Remote,Any,35000,2027-03-01
+INT0045,Vertex Innovations,Machine Learning Intern,Python;Machine Learning;Pandas;Scikit-learn;Problem Solving,Onsite,Gurugram,8000,2026-12-31
+INT0046,TechHarbor Labs,Embedded Systems Intern,C;C++;Arduino;Microcontrollers,Remote,Any,15000,2027-01-05
+INT0047,QuantumLeaf Labs,UI/UX Design Intern,Figma;Wireframing;Prototyping;UI Design,Remote,Jaipur,35000,2027-01-30
+INT0048,TerraNova Automation,Frontend Developer Intern,HTML;CSS;JavaScript;React;Data Structures,Remote,Thiruvananthapuram,7000,2027-01-30
+INT0049,TechHarbor Labs,Business Analyst Intern,Excel;SQL;Communication;PowerPoint,Onsite,Jaipur,25000,2027-02-25
+INT0050,NovaCore Systems,Electronics Design Intern,PCB Design;Altium;Circuit Analysis;Electronics;Teamwork,Hybrid,Chennai,10000,2027-01-31
+INT0051,TechHarbor Labs,Business Analyst Intern,Excel;SQL;Communication;PowerPoint,Onsite,Pune,7000,2027-02-01
+INT0052,CodeCrafters India,Frontend Developer Intern,HTML;CSS;JavaScript;React;Documentation,Hybrid,Kolkata,20000,2027-02-25
+INT0053,MiraTech Research,Machine Learning Intern,Python;Machine Learning;Pandas;Scikit-learn,Remote,Any,15000,2027-01-08
+INT0054,AsterByte Technologies,Embedded Systems Intern,C;C++;Arduino;Microcontrollers,Remote,Any,30000,2027-03-16
+INT0055,PixelForge Studio,Cloud Engineering Intern,AWS;Linux;Docker;Python;Problem Solving,Onsite,Jaipur,15000,2027-01-07
+INT0056,GreenGrid Energy,Electronics Design Intern,PCB Design;Altium;Circuit Analysis;Electronics,Hybrid,Kochi,30000,2027-03-16
+INT0057,CircuitTree Labs,Business Analyst Intern,Excel;SQL;Communication;PowerPoint;Documentation,Onsite,Visakhapatnam,12000,2026-12-26
+INT0058,DataNest Solutions,MATLAB Research Intern,MATLAB;Signal Processing;Simulink;Engineering;Teamwork,Remote,Any,18000,2027-02-05
+INT0059,BluePeak Analytics,Data Analyst Intern,Python;SQL;Excel;Power BI;Documentation,Onsite,Thiruvananthapuram,20000,2026-12-29
+INT0060,AsterByte Technologies,MATLAB Research Intern,MATLAB;Signal Processing;Simulink;Engineering;Problem Solving,Remote,Any,10000,2027-01-27
+INT0061,VoltEdge Mobility,Machine Learning Intern,Python;Machine Learning;Pandas;Scikit-learn,Hybrid,Coimbatore,25000,2027-01-17
+INT0062,MiraTech Research,Robotics Intern,ROS;Python;C++;Control Systems,Hybrid,Thiruvananthapuram,18000,2026-12-25
+INT0063,AsterByte Technologies,Business Analyst Intern,Excel;SQL;Communication;PowerPoint;Documentation,Hybrid,Jaipur,5000,2027-01-03
+INT0064,InfiWave Systems,UI/UX Design Intern,Figma;Wireframing;Prototyping;UI Design,Onsite,Chennai,5000,2027-03-01
+INT0065,PrimeLogic Technologies,Frontend Developer Intern,HTML;CSS;JavaScript;React;Documentation,Onsite,Hyderabad,12000,2027-03-17
+INT0066,NovaCore Systems,Digital Marketing Intern,SEO;Content Writing;Analytics;Social Media,Remote,Any,40000,2027-01-29
+INT0067,OrbitSoft Solutions,Electronics Design Intern,PCB Design;Altium;Circuit Analysis;Electronics,Hybrid,Thiruvananthapuram,40000,2027-01-01
+INT0068,AsterByte Technologies,Business Analyst Intern,Excel;SQL;Communication;PowerPoint,Hybrid,Ahmedabad,8000,2027-01-27
+INT0069,NexGen Robotics,Software Development Intern,Java;Python;SQL;Git,Onsite,Noida,8000,2027-03-02
+INT0070,Vertex Innovations,Data Analyst Intern,Python;SQL;Excel;Power BI;Teamwork,Onsite,Kolkata,30000,2027-03-24
+INT0071,SilverOak Networks,AI Research Intern,Python;Deep Learning;TensorFlow;Research,Hybrid,Ahmedabad,25000,2027-03-13
+INT0072,NexGen Robotics,Cloud Engineering Intern,AWS;Linux;Docker;Python,Onsite,Hyderabad,5000,2027-03-06
+INT0073,Skyline Cyberworks,AI Research Intern,Python;Deep Learning;TensorFlow;Research;Communication,Remote,Any,12000,2027-03-03
+INT0074,VoltEdge Mobility,Business Analyst Intern,Excel;SQL;Communication;PowerPoint,Hybrid,Chennai,8000,2027-03-07
+INT0075,CodeCrafters India,AI Research Intern,Python;Deep Learning;TensorFlow;Research,Hybrid,Mumbai,12000,2027-03-09
+INT0076,Skyline Cyberworks,MATLAB Research Intern,MATLAB;Signal Processing;Simulink;Engineering,Hybrid,Kochi,18000,2027-02-16
+INT0077,TechHarbor Labs,Embedded Systems Intern,C;C++;Arduino;Microcontrollers;Documentation,Hybrid,Visakhapatnam,20000,2027-03-24
+INT0078,NovaCore Systems,IoT Developer Intern,Arduino;ESP32;C++;Sensors;Git,Hybrid,Kochi,18000,2027-02-07
+INT0079,CloudSpring Technologies,Cloud Engineering Intern,AWS;Linux;Docker;Python;Teamwork,Remote,Any,15000,2027-03-12
+INT0080,TerraNova Automation,AI Research Intern,Python;Deep Learning;TensorFlow;Research;Git,Remote,Bengaluru,18000,2027-02-20
+INT0081,Skyline Cyberworks,IoT Developer Intern,Arduino;ESP32;C++;Sensors;Git,Remote,Any,35000,2027-01-12
+INT0082,DataNest Solutions,Cybersecurity Intern,Networking;Linux;Python;Cybersecurity,Onsite,Gurugram,20000,2027-03-20
+INT0083,Crestline Digital,IoT Developer Intern,Arduino;ESP32;C++;Sensors,Hybrid,Jaipur,7000,2027-01-08
+INT0084,VoltEdge Mobility,Cybersecurity Intern,Networking;Linux;Python;Cybersecurity,Onsite,Thiruvananthapuram,35000,2027-03-12
+INT0085,CodeCrafters India,VLSI Design Intern,Verilog;Digital Electronics;CMOS;Linux,Remote,Any,18000,2027-01-12
+INT0086,BluePeak Analytics,Embedded Systems Intern,C;C++;Arduino;Microcontrollers,Remote,Any,25000,2027-02-28
+INT0087,BrightPath AI,Cloud Engineering Intern,AWS;Linux;Docker;Python;Documentation,Onsite,Noida,12000,2027-03-07
+INT0088,OrbitSoft Solutions,Machine Learning Intern,Python;Machine Learning;Pandas;Scikit-learn;Git,Remote,Any,10000,2027-01-27
+INT0089,CloudSpring Technologies,IoT Developer Intern,Arduino;ESP32;C++;Sensors,Hybrid,Noida,12000,2027-02-16
+INT0090,QuantumLeaf Labs,Machine Learning Intern,Python;Machine Learning;Pandas;Scikit-learn;Problem Solving,Hybrid,Coimbatore,15000,2027-01-25
+INT0091,CodeCrafters India,UI/UX Design Intern,Figma;Wireframing;Prototyping;UI Design;Documentation,Hybrid,Noida,10000,2027-03-18
+INT0092,NexGen Robotics,MATLAB Research Intern,MATLAB;Signal Processing;Simulink;Engineering;Raspberry Pi,Remote,Any,18000,2027-01-28
+INT0093,GreenGrid Energy,Business Analyst Intern,Excel;SQL;Communication;PowerPoint,Remote,Any,25000,2027-02-12
+INT0094,BluePeak Analytics,IoT Developer Intern,Arduino;ESP32;C++;Sensors;Communication,Remote,Any,7000,2027-03-14
+INT0095,CloudSpring Technologies,IoT Developer Intern,Arduino;ESP32;C++;Sensors,Onsite,Visakhapatnam,10000,2026-12-28
+INT0096,NovaCore Systems,UI/UX Design Intern,Figma;Wireframing;Prototyping;UI Design,Hybrid,Ahmedabad,12000,2027-03-06
+INT0097,NexGen Robotics,Data Analyst Intern,Python;SQL;Excel;Power BI;Data Structures,Remote,Any,18000,2027-02-25
+INT0098,TerraNova Automation,IoT Developer Intern,Arduino;ESP32;C++;Sensors,Remote,Any,5000,2026-12-24
+INT0099,PrimeLogic Technologies,Cloud Engineering Intern,AWS;Linux;Docker;Python,Remote,Noida,30000,2027-03-08
+INT0100,Crestline Digital,IoT Developer Intern,Arduino;ESP32;C++;Sensors,Hybrid,Thiruvananthapuram,15000,2027-01-13
+INT0101,QuantumLeaf Labs,MATLAB Research Intern,MATLAB;Signal Processing;Simulink;Engineering;Teamwork,Hybrid,Mysuru,12000,2027-03-10
+INT0102,TerraNova Automation,MATLAB Research Intern,MATLAB;Signal Processing;Simulink;Engineering,Hybrid,Coimbatore,15000,2027-01-26
+INT0103,Skyline Cyberworks,VLSI Design Intern,Verilog;Digital Electronics;CMOS;Linux,Hybrid,Kolkata,7000,2027-01-22
+INT0104,PixelForge Studio,Digital Marketing Intern,SEO;Content Writing;Analytics;Social Media;Git,Remote,Any,12000,2026-12-25
+INT0105,DataNest Solutions,MATLAB Research Intern,MATLAB;Signal Processing;Simulink;Engineering;Communication,Onsite,Coimbatore,25000,2027-02-12
+INT0106,SilverOak Networks,Cybersecurity Intern,Networking;Linux;Python;Cybersecurity,Remote,Hyderabad,40000,2027-02-10
+INT0107,VoltEdge Mobility,Embedded Systems Intern,C;C++;Arduino;Microcontrollers;Teamwork,Onsite,Pune,25000,2026-12-24
+INT0108,OrbitSoft Solutions,Electronics Design Intern,PCB Design;Altium;Circuit Analysis;Electronics,Hybrid,New Delhi,8000,2027-01-20
+INT0109,CloudSpring Technologies,IoT Developer Intern,Arduino;ESP32;C++;Sensors;Raspberry Pi,Hybrid,Coimbatore,20000,2027-01-22
+INT0110,Vertex Innovations,Machine Learning Intern,Python;Machine Learning;Pandas;Scikit-learn,Hybrid,Coimbatore,10000,2026-12-25
+INT0111,BluePeak Analytics,Cybersecurity Intern,Networking;Linux;Python;Cybersecurity,Hybrid,Mysuru,40000,2027-03-22
+INT0112,QuantumLeaf Labs,IoT Developer Intern,Arduino;ESP32;C++;Sensors,Hybrid,Noida,15000,2027-03-11
+INT0113,NovaCore Systems,Cloud Engineering Intern,AWS;Linux;Docker;Python,Remote,Mumbai,7000,2027-01-13
+INT0114,CloudSpring Technologies,Embedded Systems Intern,C;C++;Arduino;Microcontrollers,Hybrid,Pune,12000,2026-12-26
+INT0115,CircuitTree Labs,Embedded Systems Intern,C;C++;Arduino;Microcontrollers;Git,Remote,Any,20000,2027-03-10
+INT0116,NexGen Robotics,AI Research Intern,Python;Deep Learning;TensorFlow;Research,Hybrid,Gurugram,40000,2027-02-27
+INT0117,PixelForge Studio,UI/UX Design Intern,Figma;Wireframing;Prototyping;UI Design;Raspberry Pi,Hybrid,Mysuru,5000,2027-01-29
+INT0118,AsterByte Technologies,Software Development Intern,Java;Python;SQL;Git,Hybrid,Visakhapatnam,10000,2027-02-16
+INT0119,Skyline Cyberworks,Robotics Intern,ROS;Python;C++;Control Systems,Onsite,New Delhi,8000,2027-01-12
+INT0120,PrimeLogic Technologies,Frontend Developer Intern,HTML;CSS;JavaScript;React;Data Structures,Onsite,Kochi,40000,2027-01-24

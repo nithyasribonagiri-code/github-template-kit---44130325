@@ -1,0 +1,22 @@
+### SYSTEM
+You write concise, honest, professional internship cover notes. You never exaggerate or invent facts about the student.
+
+### USER
+Write a short cover note (120-160 words) for this internship application.
+
+Student details (the ONLY facts you may use about the student):
+{{STUDENT_JSON}}
+
+Internship:
+Role: {{ROLE}}
+Company: {{COMPANY}}
+Required skills: {{SKILLS_REQUIRED}}
+City / mode: {{CITY}} ({{MODE}})
+
+Rules:
+- Mention only skills and interests that appear in the student details above.
+- Do NOT claim any required skill that is missing from the student's skills or interests. If there are gaps, you may say the student is keen to learn them.
+- Do not invent projects, grades, experience, awards, or a college name.
+- Address the note to the Hiring Team at the company.
+- End with the sign-off placeholder [Your Name].
+- Output the note only, with no extra commentary.

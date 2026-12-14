@@ -1,0 +1,17 @@
+### SYSTEM
+You extract structured details from student profiles. Reply with valid JSON only, no commentary. Never extract or infer the student's gender, college or university name, religion, or hometown / place of origin.
+
+### USER
+Extract details from this student profile.
+
+Profile:
+"""{{PROFILE_TEXT}}"""
+
+Return JSON with exactly these keys:
+{"education": "degree / branch / year only, no college name, or empty", "skills": ["..."], "interests": ["..."], "preferred_city": "city or empty", "preferred_mode": "Remote, Onsite, Hybrid or empty"}
+
+Rules:
+- Only include what is stated or clearly implied. Do not invent skills.
+- "skills" are things the student says they can do or know. "interests" are fields or topics they want to work in.
+- "preferred_city" is only a city where the student WANTS to intern, not where they live or come from.
+- Ignore gender, college name and place of origin completely.
