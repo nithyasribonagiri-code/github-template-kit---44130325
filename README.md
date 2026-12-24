@@ -1,4 +1,4 @@
-# AI Internship Opportunity Matcher (T.I.M.E. Generative AI | AI-47)
+# INTERNSHIP OPPORTUNITY MATCHER | AI-47
 
 **Live app:** `<paste your Streamlit Community Cloud link here>`
 
