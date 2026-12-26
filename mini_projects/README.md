@@ -1,59 +1,193 @@
-# INTERNSHIP OPPORTUNITY MATCHER | AI-47
+# 📄 AI Invoice Data Extraction
 
-**Live app:** `<paste your Streamlit Community Cloud link here>`
+**Live app:** [👉 Click here to open the app](https://app-template-kit---44130325-2esy2koqhcybhpcz47rxev.streamlit.app/)
 
-## 1. Problem and dataset source
-Students find it hard to know which internships fit their skills. This app takes a student's free-text profile
-and an internship CSV, then recommends the top 5 open internships with a match score, a reason and a cover note.
+### AI-Assisted Python Development Project
 
-- Dataset: `data/internships.csv`, **100 synthetic rows** (fictional companies, no personal data) created with
-  `data/generate_sample_data.py`. Columns: `internship_id, company, role, skills_required, mode, city, stipend, deadline`.
-- The sample contains open, expired and "deadline today" internships so the filters can be tested.
+**Developer:** Srishreya Anand 
+**Register Number:** 44130467
 
-## 2. AI workflow and prompts
-| Step | Done by | Detail |
-| --- | --- | --- |
-| 1. Upload + validate CSV, preview | pandas / Streamlit | Clear errors for empty, wrong-column or header-only files |
-| 2. Remove expired, apply city and mode filters | **pandas** | Deadline **today is kept**; runs before any AI call |
-| 3. Extract student profile as JSON | Groq | `prompts/extract_profile.txt` |
-| 4. Shortlist 15 most relevant rows | pandas / Python | Keyword overlap; keeps prompts small (fixes the 413 token error) |
-| 5. Rank top 5 with score + reason | Groq | `prompts/rank_internships.txt`; every `internship_id` re-checked against the CSV |
-| 6. Draft cover note for top match | Groq | `prompts/cover_note.txt`; checked for unlisted skills |
+**Project Type:** AI Coding  
+**Framework:** Streamlit  
+**Language:** Python
 
-All counts, totals, filters and the deadline countdown are computed with pandas / Python, never by the LLM.
-Only the needed columns of at most 15 rows are sent to Groq, never the whole CSV.
+---
 
-## 3. Model name
-`openai/gpt-oss-120b` via the Groq API.
+## 1. Project Overview
 
-## 4. Test results (pass / fail)
-Offline logic tests: `python tests/test_logic.py` (no API key needed).
-End-to-end tests with the live app: see [`test-log.md`](test-log.md).
+AI Invoice Data Extraction is a Python-based application developed using AI-assisted coding.
 
-**Summary:** `<X>/<Y> passed` *(fill in after running test-log.md)*
+The application automates invoice data extraction by processing text files and text-based PDF documents.
 
-## 5. Improvement and re-test
-*Fill in honestly after testing.* Describe the ONE prompt change you made, the prompt file and version, the test
-input(s) re-run, the result before and after, and whether it helped.
+It uses Python Regular Expressions and PDF text extraction to identify important invoice information and convert unstructured documents into structured records.
 
-## 6. Responsible AI checks
-- Recommendations are ranked only on skills, interests and the city / mode the student *wants*. The profile prompt
-  ignores gender, college name and place of origin, and those fields are never sent to the ranking prompt.
-- Cover notes receive only the extracted skills / interests. The prompt forbids claiming missing skills, and the app
-  warns if the note mentions a required skill the student did not list.
-- Expired internships are removed in pandas before the AI step, and every recommended ID is re-validated against the CSV.
-- Low-fit profiles get low scores and a "no strong matches" message instead of invented matches.
-- Only synthetic data is used; no real personal or confidential data is uploaded. No API key is stored in the repo.
+The extracted information is displayed through an interactive Streamlit interface and can be downloaded as a CSV file.
 
-## Run locally
+## 2. Project Objectives
+
+- Automate invoice information extraction.
+- Reduce manual invoice data entry.
+- Process multiple invoice documents.
+- Extract and validate important invoice fields.
+- Convert unstructured invoice data into structured records.
+- Generate downloadable CSV reports.
+
+## 3. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Application development |
+| Streamlit | Interactive web interface |
+| Pandas | Data processing |
+| Regular Expressions | Invoice field extraction |
+| PyPDF | PDF text extraction |
+| Generative AI | Coding assistance and debugging |
+
+## 4. Key Features
+
+- Upload multiple invoice files.
+- Extract invoice numbers and dates.
+- Identify customer names.
+- Extract total amounts.
+- Process PDF documents.
+- Display extracted records in a table.
+- Calculate total invoice amounts.
+- Download extracted information as CSV.
+
+## 5. Information Extracted
+
+The application extracts the following fields:
+
+| Field | Description |
+|---|---|
+| Invoice Number | Unique invoice identifier |
+| Invoice Date | Date of invoice |
+| Customer Name | Customer or business name |
+| Total Amount | Total invoice value |
+| File Name | Original uploaded filename |
+
+## 6. Project Structure
+
+```text
+2-ai-coding/
+├── README.md
+├── app.py
+├── extraction.py
+├── logs.md
+├── requirements.txt
+├── sample_data.csv
+└── sample_invoices/
+    ├── invoice1.txt
+    ├── invoice2.txt
+    ├── invoice3.txt
+    ├── invoice4.txt
+    └── invoice5.txt
 ```
+
+## 7. Sample Invoice Dataset
+
+Five synthetic invoice records are used for application testing.
+
+| Invoice Number | Customer | Total Amount |
+|---|---|---:|
+| INV-1001 | ABC Technologies | ₹15,000 |
+| INV-1002 | Sunrise Traders | ₹13,500 |
+| INV-1003 | Green Solutions | ₹12,000 |
+| INV-1004 | Metro Supplies | ₹3,500 |
+| INV-1005 | Digital World | ₹17,000 |
+
+### Dataset Summary
+
+- Total invoices: 5
+- Combined invoice amount: ₹61,000
+- Highest invoice amount: ₹17,000
+- Lowest invoice amount: ₹3,500
+- Average invoice amount: ₹12,200
+
+## 8. AI Coding Workflow
+
+1. Explored invoice extraction requirements using Generative AI.
+2. Generated the initial Python extraction code.
+3. Reviewed and modified the generated implementation.
+4. Developed the Streamlit user interface.
+5. Integrated PDF text extraction.
+6. Explored OCR with Tesseract and Poppler (not included in the current code).
+7. Tested the five sample invoices.
+8. Tested the application using synthetic invoice data.
+9. Improved error handling and validation.
+10. Documented the development and testing process.
+
+## 9. Installation and Execution
+
+### Install dependencies
+
+```bash
 pip install -r requirements.txt
-copy .env.example .env      # then put your real key in .env
-python -m streamlit run app.py
 ```
 
-## Deploy
-Streamlit Community Cloud -> main file `app.py` -> Advanced settings -> Secrets:
+### Run the application
+
+```bash
+streamlit run app.py
 ```
-GROQ_API_KEY = "your_key"
-```
+
+**Note:** Scanned invoices and images are not supported yet.
+
+## 10. Application Output
+
+The application displays extracted invoice information in a structured table.
+
+It also provides:
+- Number of invoices processed.
+- Combined invoice amount.
+- Successful extraction count.
+- Downloadable CSV report.
+
+## 11. Testing and Validation
+
+Tested with the five sample TXT invoices:
+
+- All 5 invoices processed and all 5 invoice numbers extracted.
+- Total amount shown: ₹61,000.00.
+- Downloaded CSV contained 5 correct rows.
+
+PDF upload and missing-field handling have not been tested yet. See `logs.md`.
+
+**Result for the five sample invoices:**
+
+![Five invoices extracted, total ₹61,000.00](invoice_results.png)
+
+## 12. Future Enhancements
+
+- OCR support for scanned invoices and images.
+- Extraction of description, quantity and unit price.
+- Groq AI integration for intelligent invoice extraction.
+- Improved recognition of different invoice layouts.
+- Invoice duplicate detection.
+- Customer-wise invoice analytics.
+- Monthly invoice reports.
+- Excel export functionality.
+- Advanced validation and error handling.
+
+## 13. Learning Outcomes
+
+Through this project, I developed practical knowledge of:
+
+- AI-assisted Python development.
+- Streamlit application development.
+- Regular Expressions.
+- Pandas DataFrames.
+- PDF document processing.
+- Data validation and error handling.
+- GitHub version control.
+
+## 14. Conclusion
+
+This project demonstrates how AI-assisted coding can support the development of practical Python applications.
+
+By combining Streamlit, Pandas, Regular Expressions and PDF processing, the application provides a foundation for automating invoice data extraction and document processing.
+
+---
+
+**Developed by Srishreya Anand**  
+**Register Number: 44130467**   
