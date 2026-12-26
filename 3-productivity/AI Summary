@@ -1,0 +1,67 @@
+AI Internship Opportunity Matcher (T.I.M.E. Generative AI, AI-47) helps students find internships that fit their skills. A student pastes a free-text profile and uploads an internship CSV. The app returns the top 5 open internships, each with a match score, a reason, and a drafted cover note.
+
+How it works:
+
+pandas/Python validates the CSV, removes expired internships (a deadline of today is kept), applies city and mode filters, and shortlists 15 rows by keyword overlap. It also does all counting and the deadline countdown.
+Groq (openai/gpt-oss-120b) extracts the student profile as JSON, ranks the top 5 with reasons, and drafts a cover note for the best match.
+Only the needed columns of at most 15 rows are sent to the model, which also fixed the 413 token error.
+
+Data: 100 synthetic rows with fictional companies and no personal data. They include open, expired and deadline-today internships so the filters can be tested.
+
+Responsible AI: Ranking ignores gender, college and place of origin. Cover notes can't claim skills the student didn't list. Every recommended ID is re-checked against the CSV, and weak profiles get a "no strong matches" message instead of invented ones.
+
+AI-made slide outline
+
+1. AI Internship Opportunity Matcher
+
+T.I.M.E. Generative AI mini-project | AI-47
+
+2. The problem and the data
+
+Students struggle to tell which internships fit their skills.
+The app takes a free-text profile and an internship CSV, then returns the top 5 open matches with a score, a reason and a cover note.
+Stats: 100 synthetic rows, 8 columns, 5 top matches.
+The sample data mixes open, expired and deadline-today rows to test the filters.
+
+3. How it works
+
+Upload and validate the CSV (pandas).
+Filter out expired rows and apply city and mode (pandas).
+Read the profile as JSON (Groq).
+Shortlist 15 rows by keyword overlap (pandas).
+Rank the top 5 with reasons (Groq).
+Draft the cover note (Groq).
+
+4. Code counts, AI writes
+
+pandas/Python handles counts, totals, filters, the deadline countdown, the shortlist and ID re-checks.
+Groq handles profile extraction, ranking with reasons and the cover note.
+Only the needed columns of at most 15 rows go to the model, never the whole CSV.
+
+5. The tech stack
+
+Model: openai/gpt-oss-120b via the Groq API.
+Streamlit for the UI, deployed on Community Cloud.
+pandas for data handling.
+Prompt files: extract_profile, rank_internships, cover_note.
+
+6. Responsible AI by design
+
+Fair ranking: gender, college and place of origin are ignored.
+Honest cover notes: the prompt forbids unlisted skills, and the app warns on a mismatch.
+Verified output: expired rows are removed before the AI step, and every ID is checked against the CSV.
+No invented matches: weak profiles get a "no strong matches" message.
+Only synthetic data is used, and no API key is in the repo.
+
+7. Testing and improvement
+
+Offline logic tests: python tests/test_logic.py.
+End-to-end tests on the live app, logged in test-log.md.
+Built-in edge cases in the sample CSV.
+Improve and re-test: change one prompt, re-run the same inputs, compare before and after, and record whether it helped.
+
+8. Run it and ship it
+
+Run locally: install requirements, copy .env.example to .env, then run python -m streamlit run app.py.
+Deploy on Streamlit Community Cloud with main file app.py and the secret GROQ_API_KEY.
+Thank you.
