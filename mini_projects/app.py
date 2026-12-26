@@ -1,21 +1,3 @@
-"""
-AI Internship Opportunity Matcher (T.I.M.E. Generative AI | AI-47)
-Streamlit + Pandas + Groq API
-
-Flow
-1. Upload CSV -> validate -> preview (st.dataframe)
-2. pandas removes expired internships (deadline today is kept), then applies city / mode filters
-3. Groq extracts the student profile from free text (JSON)
-4. pandas/Python shortlists the 15 most relevant internships locally (keeps prompts small)
-5. Groq ranks the top 5 with match score + reason; every ID is re-checked against the CSV
-6. Groq drafts a cover note for the top match; it is checked for unlisted skills
-
-All counts, filters and the deadline countdown are computed with pandas / Python, never by the LLM.
-Prompts live in the prompts/ folder.
-
-Run:  python -m streamlit run app.py
-"""
-
 import json
 import os
 import re
