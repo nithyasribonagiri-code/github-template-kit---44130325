@@ -1,36 +1,38 @@
-# 📄 AI Invoice Data Extraction
+# 🎓 AI Internship Matcher
 
 **Live app:** [👉 Click here to open the app](https://app-template-kit---44130325-2esy2koqhcybhpcz47rxev.streamlit.app/)
 
 ### AI-Assisted Python Development Project
 
-**Developer:** Srishreya Anand 
-**Register Number:** 44130467
+**Developer:** Nithyasri BK  
+**Department:** Electronics and Communication Engineering (ECE)  
+**Institution:** Sathyabama Institute of Science and Technology
 
 **Project Type:** AI Coding  
 **Framework:** Streamlit  
-**Language:** Python
+**Language:** Python  
+**AI Integration:** Groq API
 
 ---
 
 ## 1. Project Overview
 
-AI Invoice Data Extraction is a Python-based application developed using AI-assisted coding.
+AI Internship Matcher is a Python-based application developed using AI-assisted coding.
 
-The application automates invoice data extraction by processing text files and text-based PDF documents.
+The application helps students discover internship opportunities based on the information they provide about their skills, interests and preferences.
 
-It uses Python Regular Expressions and PDF text extraction to identify important invoice information and convert unstructured documents into structured records.
+It uses Generative AI through the Groq API to analyse a student's profile and extract relevant details. The application then uses the internship dataset to identify opportunities that may match the student's profile and preferences.
 
-The extracted information is displayed through an interactive Streamlit interface and can be downloaded as a CSV file.
+The results are presented through an interactive Streamlit interface using structured internship information stored in a CSV file.
 
 ## 2. Project Objectives
 
-- Automate invoice information extraction.
-- Reduce manual invoice data entry.
-- Process multiple invoice documents.
-- Extract and validate important invoice fields.
-- Convert unstructured invoice data into structured records.
-- Generate downloadable CSV reports.
+- Simplify the process of finding relevant internship opportunities.
+- Analyse student profiles using Generative AI.
+- Identify skills, interests and internship preferences from user input.
+- Match student profiles with available internship records.
+- Help students explore opportunities across different roles and locations.
+- Present internship information in a clear, structured format.
 
 ## 3. Technologies Used
 
@@ -38,156 +40,189 @@ The extracted information is displayed through an interactive Streamlit interfac
 |---|---|
 | Python | Application development |
 | Streamlit | Interactive web interface |
-| Pandas | Data processing |
-| Regular Expressions | Invoice field extraction |
-| PyPDF | PDF text extraction |
-| Generative AI | Coding assistance and debugging |
+| Pandas | CSV reading and data processing |
+| Groq API | AI-assisted profile analysis |
+| CSV | Internship dataset storage |
+| python-dotenv | Loading API credentials from environment variables |
+| Generative AI | Coding assistance, debugging and profile extraction |
 
 ## 4. Key Features
 
-- Upload multiple invoice files.
-- Extract invoice numbers and dates.
-- Identify customer names.
-- Extract total amounts.
-- Process PDF documents.
-- Display extracted records in a table.
-- Calculate total invoice amounts.
-- Download extracted information as CSV.
+- Enter a student's profile in natural language.
+- Analyse profile information using the Groq API.
+- Extract relevant skills and areas of interest.
+- Identify preferred locations and work modes when provided.
+- Compare profile information with internship requirements.
+- Display internship opportunities from the CSV dataset.
+- Present details such as company, role, required skills, work mode, city, stipend and deadline.
+- Use a structured dataset that can be updated with additional internship records.
 
-## 5. Information Extracted
+## 5. Internship Information Used
 
-The application extracts the following fields:
+The application reads internship information from `internships.csv`.
 
-| Field | Description |
+| Column | Description |
 |---|---|
-| Invoice Number | Unique invoice identifier |
-| Invoice Date | Date of invoice |
-| Customer Name | Customer or business name |
-| Total Amount | Total invoice value |
-| File Name | Original uploaded filename |
+| internship_id | Unique internship identifier |
+| company | Company name |
+| role | Internship role or job title |
+| skills_required | Required skills separated by semicolons |
+| mode | Work mode: Remote, Onsite or Hybrid |
+| city | Internship location |
+| stipend | Monthly stipend in Indian Rupees (INR) |
+| deadline | Last date to apply |
 
 ## 6. Project Structure
 
 ```text
-2-ai-coding/
+Internship-Matcher/
 ├── README.md
 ├── app.py
-├── extraction.py
-├── logs.md
+├── internships.csv
 ├── requirements.txt
-├── sample_data.csv
-└── sample_invoices/
-    ├── invoice1.txt
-    ├── invoice2.txt
-    ├── invoice3.txt
-    ├── invoice4.txt
-    └── invoice5.txt
+└── .env
 ```
 
-## 7. Sample Invoice Dataset
+**Note:** Keep `.env` private. Do not upload API keys or other secrets to GitHub. Add `.env` to `.gitignore`.
 
-Five synthetic invoice records are used for application testing.
+## 7. Internship Dataset
 
-| Invoice Number | Customer | Total Amount |
-|---|---|---:|
-| INV-1001 | ABC Technologies | ₹15,000 |
-| INV-1002 | Sunrise Traders | ₹13,500 |
-| INV-1003 | Green Solutions | ₹12,000 |
-| INV-1004 | Metro Supplies | ₹3,500 |
-| INV-1005 | Digital World | ₹17,000 |
+The project uses a synthetic internship dataset containing **120 sample internship records**.
+
+The dataset includes opportunities across different areas, such as:
+
+- VLSI Design
+- Embedded Systems
+- Electronics Design
+- MATLAB Research
+- Software Development
+- Data Analytics
+- Artificial Intelligence and Machine Learning
+- Robotics and IoT
+- Cybersecurity
+- Cloud Engineering
+- UI/UX Design
+- Digital Marketing
 
 ### Dataset Summary
 
-- Total invoices: 5
-- Combined invoice amount: ₹61,000
-- Highest invoice amount: ₹17,000
-- Lowest invoice amount: ₹3,500
-- Average invoice amount: ₹12,200
+- Total internship records: 120
+- Total columns: 8
+- Dataset format: CSV
+- Stipend: Monthly amount in INR
+- Work modes: Remote, Onsite and Hybrid
+
+**Note:** The company names and internship listings in this sample dataset are synthetic. They are intended for application development and testing, not as verified or currently available job vacancies.
 
 ## 8. AI Coding Workflow
 
-1. Explored invoice extraction requirements using Generative AI.
-2. Generated the initial Python extraction code.
-3. Reviewed and modified the generated implementation.
-4. Developed the Streamlit user interface.
-5. Integrated PDF text extraction.
-6. Explored OCR with Tesseract and Poppler (not included in the current code).
-7. Tested the five sample invoices.
-8. Tested the application using synthetic invoice data.
-9. Improved error handling and validation.
-10. Documented the development and testing process.
+1. Identified the requirements for an AI-based internship matching application.
+2. Prepared a structured internship dataset in CSV format.
+3. Designed the application workflow using Python and Streamlit.
+4. Integrated the Groq API for AI-assisted student profile analysis.
+5. Developed profile extraction for skills, interests and preferences.
+6. Connected the application to the internship dataset using Pandas.
+7. Developed the interface to present relevant internship information.
+8. Tested the application with sample student profile inputs.
+9. Debugged API, data-processing and application errors.
+10. Documented the project structure and execution process.
 
 ## 9. Installation and Execution
 
-### Install dependencies
+### Step 1: Clone or download the project
+
+Open the project folder in your code editor or terminal.
+
+### Step 2: Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Run the application
+### Step 3: Configure the Groq API key
+
+Create a `.env` file in the project folder and add:
+
+```env
+GROQ_API_KEY=your_groq_api_key_here
+```
+
+Replace the placeholder with your own Groq API key. Do not share or commit this file.
+
+### Step 4: Check the project files
+
+Make sure `app.py`, `internships.csv` and `requirements.txt` are in the project folder.
+
+### Step 5: Run the application
 
 ```bash
 streamlit run app.py
 ```
 
-**Note:** Scanned invoices and images are not supported yet.
+The application will open in your browser using the local Streamlit address shown in the terminal.
 
 ## 10. Application Output
 
-The application displays extracted invoice information in a structured table.
+The application is designed to:
 
-It also provides:
-- Number of invoices processed.
-- Combined invoice amount.
-- Successful extraction count.
-- Downloadable CSV report.
+- Accept a student's profile description.
+- Extract relevant profile information using AI.
+- Use the internship dataset to identify matching opportunities.
+- Display internship details in a structured interface.
+
+The internship records include the company, role, required skills, work mode, city, stipend and application deadline.
 
 ## 11. Testing and Validation
 
-Tested with the five sample TXT invoices:
+The project dataset contains 120 synthetic internship records for testing the application's data-loading and matching workflow.
 
-- All 5 invoices processed and all 5 invoice numbers extracted.
-- Total amount shown: ₹61,000.00.
-- Downloaded CSV contained 5 correct rows.
+Suggested validation checks:
 
-PDF upload and missing-field handling have not been tested yet. See `logs.md`.
+- Confirm that `internships.csv` loads successfully.
+- Verify that all required columns are present.
+- Test profile inputs containing different skills and interests.
+- Check that extracted profile information is handled correctly.
+- Verify that displayed internship details correspond to the CSV records.
+- Test missing or incomplete profile information.
+- Check the application behaviour when the API key is missing or the API request fails.
 
-**Result for the five sample invoices:**
-
-![Five invoices extracted, total ₹61,000.00](invoice_results.png)
+Record the results of tests actually performed before publishing this README. Do not describe an untested feature as successfully validated.
 
 ## 12. Future Enhancements
 
-- OCR support for scanned invoices and images.
-- Extraction of description, quantity and unit price.
-- Groq AI integration for intelligent invoice extraction.
-- Improved recognition of different invoice layouts.
-- Invoice duplicate detection.
-- Customer-wise invoice analytics.
-- Monthly invoice reports.
-- Excel export functionality.
-- Advanced validation and error handling.
+- Add more internship records from verified sources.
+- Improve matching accuracy using weighted skill relevance.
+- Add filters for stipend, location, work mode and application deadline.
+- Provide a match score with an explanation of why each internship is relevant.
+- Add student profile saving and history.
+- Include internship bookmarking functionality.
+- Add resume upload and skill extraction.
+- Provide notifications for approaching application deadlines.
+- Add administrator functionality to update the internship dataset.
+- Deploy the application online for wider access.
 
 ## 13. Learning Outcomes
 
 Through this project, I developed practical knowledge of:
 
-- AI-assisted Python development.
-- Streamlit application development.
-- Regular Expressions.
-- Pandas DataFrames.
-- PDF document processing.
-- Data validation and error handling.
-- GitHub version control.
+- AI-assisted Python application development.
+- Streamlit web application development.
+- Integrating an AI API with a Python application.
+- Prompt design and structured AI responses.
+- Pandas and CSV data processing.
+- Matching user profile information with structured datasets.
+- Environment variables and API key management.
+- Debugging, testing and error handling.
+- Git and GitHub version control.
 
 ## 14. Conclusion
 
-This project demonstrates how AI-assisted coding can support the development of practical Python applications.
+AI Internship Matcher demonstrates how Generative AI and Python can be combined to make internship discovery more organised and accessible.
 
-By combining Streamlit, Pandas, Regular Expressions and PDF processing, the application provides a foundation for automating invoice data extraction and document processing.
+By integrating Streamlit, Pandas, a structured internship dataset and the Groq API, the project provides a foundation for analysing student profiles and identifying internship opportunities that align with their skills and preferences.
 
 ---
 
-**Developed by Srishreya Anand**  
-**Register Number: 44130467**   
+**Developed by Nithyasri BK**  
+**Department of Electronics and Communication Engineering**  
+**Sathyabama Institute of Science and Technology**
