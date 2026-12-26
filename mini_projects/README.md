@@ -1,6 +1,6 @@
 # 🎓 AI Internship Matcher
 
-**Live app:** [👉 Click here to open the app](https://app-template-kit---44130325-2esy2koqhcybhpcz47rxev.streamlit.app/)
+**Live app:** [👉 Click here to open the app](https://app-template-kit---44130325-hdwntsvbt7abx6mbkmzzzs.streamlit.app/)
 
 ### AI-Assisted Python Development Project
 
